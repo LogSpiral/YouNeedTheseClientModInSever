@@ -1,0 +1,26 @@
+允许你在服务端指定客户端必须开启的客户端mod
+需要在服务端对应设备的模组文件夹(Mods文件夹)下有那些客户端mod
+除此之外，还要在同目录(Mods文件夹下)提供serverHandledClientEnabled文件
+该文件可以是任何后缀名，内容参考以下格式
+
+你想要强制启动的客户端模组内部名字叫ExampleClient和ClientTest
+不同文件之间要换行
+那文件内容是：
+
+ExampleClient
+ClientTest
+
+
+
+Allows you to specify the client mod that must be enabled on the server
+You need to have those client mods in the "Mods" folder of the corresponding device on the server side
+In addition to this, the serverHandledClientEnabled file should be provided in the same directory (in the "Mods" folder).
+The file can be any extensions, and the content refers to the following format
+
+If the internal names of the client mods you want to force start are ExampleClient and ClientTest
+Line breaks between different files
+The content of the file is:
+
+ExampleClient
+ClientTest
+

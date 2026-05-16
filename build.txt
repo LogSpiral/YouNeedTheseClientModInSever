@@ -1,0 +1,4 @@
+displayName = 加入服务器你一定要开的客户端莫得！YouNeedTheseClientModInSever!
+author = 包丢失
+version = 0.1
+side = Server
